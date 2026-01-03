@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adidas-like Demo</title>
+    <meta name="description" content="A simple Adidas-inspired landing page demo (for learning and prototyping).">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+
+
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="container nav-inner">
+            <div class="logo"><a href="#">ADIDAS</a></div>
+            <button class="menu-toggle" aria-label="Open menu" aria-controls="primary-nav" aria-expanded="false">☰</button>
+            <nav id="primary-nav" class="main-nav" aria-label="Primary">
+                <ul>
+                    <li><a href="#">Men</a></li>
+                    <li><a href="#">Women</a></li>
+                    <li><a href="#">Kids</a></li>
+                    <li><a href="#">Sports</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button class="icon-btn search" aria-label="Search">🔍</button>
+                <button class="icon-btn cart" aria-label="Cart">🛒</button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+    <section class="hero" role="region" aria-label="Featured">
+            <div class="hero-content container reveal">
+            <h1>Impossible is nothing</h1>
+            <p>Discover the latest performance gear — built for athletes.</p>
+            <div class="hero-cta">
+                <a href="#products" class="btn primary">Shop Men</a>
+                <a href="#products" class="btn secondary">Shop Women</a>
+            </div>
+        </div>
+    </section>
+    <section class="products container" aria-label="Featured products">
+        <h2>Featured</h2>
+        <!-- add id for smooth-scroll target -->
+        <div id="products-anchor"></div>
+        
+        <div class="product-grid">
+            <article class="card reveal">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800&auto=format&fit=crop&fm=jpg" alt="Running shoes" />
+                <div class="card-body">
+                    <h3>Ultraboost Shoes</h3>
+                    <p class="price">$180</p>
+                    <a class="btn primary" href="#">Shop</a>
+                </div>
+            </article>
+            <article class="card reveal">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1520975911650-cb6b8b6b9afc?q=80&w=800&auto=format&fit=crop&fm=jpg" alt="Training apparel" />
+                <div class="card-body">
+                    <h3>Training Jacket</h3>
+                    <p class="price">$120</p>
+                    <a class="btn primary" href="#">Shop</a>
+                </div>
+            </article>
+            <article class="card reveal">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1520975912016-3b051b3f7f0b?q=80&w=800&auto=format&fit=crop&fm=jpg" alt="Soccer cleats" />
+                <div class="card-body">
+                    <h3>Predator Cleats</h3>
+                    <p class="price">$200</p>
+                    <a class="btn primary" href="#">Shop</a>
+                </div>
+            </article>
+            <article class="card reveal">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1508609349937-5ec4ae374ebf?q=80&w=800&auto=format&fit=crop&fm=jpg" alt="Lifestyle sneaker" />
+                <div class="card-body">
+                    <h3>Forum Sneakers</h3>
+                    <p class="price">$100</p>
+                    <a class="btn primary" href="#">Shop</a>
+                </div>
+            </article>
+        </div>
+    </section>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="col">
+                <strong>ADIDAS</strong>
+                <nav aria-label="Footer">
+                    <ul>
+                        <li><a href="#">Help</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="col">
+                <small>&copy; 2025 Adidas-like demo</small>
+            </div>
+        </div>
+    </footer>
+    </main>
+
+    <script src="../script.js"></script>
+</body>
+</html>
